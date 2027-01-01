@@ -1,0 +1,32 @@
+THE WATCHER — QUICK INSTALL GUIDE (ANDROID)
+===========================================
+100% local on-device guard. Zero ads, zero cloud servers, zero accounts.
+
+STEP 1 — INSTALL THE APK
+1. Unzip The-Watcher-v1.0.0.zip using your phone's built-in Files app
+   (ignore any ads if you used a third-party free unzip app from the Play Store).
+2. Tap app-release.apk.
+3. If Android asks "Allow installing unknown apps", tap Settings -> Allow -> Install.
+
+STEP 2 — ALLOW RESTRICTED SETTINGS (ANDROID 13+ SIDELOAD STEP — 10 SECONDS)
+Because this app is installed directly instead of from Google Play, Android locks
+Accessibility and Device Admin until you approve it once:
+1. Open your phone's Settings -> Apps -> The Watcher.
+2. Tap the three dots (⋮) in the top-right corner.
+3. Tap "Allow restricted settings" and confirm with your PIN/fingerprint.
+
+STEP 3 — TURN ON THE WATCHER GUARD
+1. Open The Watcher and tap the big "Enable The Watcher in Accessibility Settings" button.
+2. Find "The Watcher Guard" and toggle it ON.
+
+STEP 4 — FINISH QUICK SETUP (IN THE "SETUP" TAB)
+1. Tap "Allow Unrestricted Battery" so your phone never puts The Watcher to sleep.
+2. (Optional — PERMANENT UNINSTALL BLOCK) Tap "Enable Device Admin" ONLY if you want
+   to block uninstalling The Watcher on your phone.
+3. (Optional) On the Home tab, tap "Enable Local DNS Sinkhole (Wi-Fi + 5G)" for
+   network-level blocking. (If you ever enable Always-on VPN in Android Settings,
+   leave "Block connections without VPN" OFF so normal apps keep internet.)
+
+STEP 5 — VERIFY
+Tap "Run Self-Test" on the Home tab — all 13/13 local checks should PASS.
+

@@ -1,0 +1,34 @@
+# Build & local toolchain
+.gradle/
+.kotlin/
+.toolchain/
+local.properties
+app/build/
+build/
+*.iml
+.idea/
+
+# Signing keys, secrets & release archives (upload APKs to GitHub Releases, not git)
+*.jks
+*.keystore
+*.zip
+*.apk
+*.aab
+keystore.properties
+
+# Logs, databases, screenshots, OCR dumps & local test artifacts
+*.log
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.enc
+*.jpg
+*.jpeg
+*.png
+!app/src/main/res/drawable/ic_jev_launcher.png
+logs/
+screenshots/
+visual_snaps/
+ocr_dumps/
+test_artifacts/

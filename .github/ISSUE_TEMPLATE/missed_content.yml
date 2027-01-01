@@ -1,0 +1,28 @@
+name: Missed Content or False Positive
+description: Report a bypass, missed domain/app, or safe app that was mistakenly blocked
+labels: ["detection"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Report Type
+      options:
+        - False Positive (safe app/page was blocked)
+        - Missed Content / Bypass (should have been blocked)
+    validations:
+      required: true
+  - type: input
+    id: app_or_browser
+    attributes:
+      label: App or Browser Involved
+      placeholder: e.g. Chrome, YouTube, Samsung Internet
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details (no personal info or explicit images)
+      description: Describe which layer acted (or didn't) and the general pattern.
+    validations:
+      required: true
+

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">The Watcher</string>
+    <string name="accessibility_service_description">Monitors active browser URLs and on-screen text 100% locally on-device to block explicit content and enforce TimeLock Zen cooldowns.</string>
+</resources>
+

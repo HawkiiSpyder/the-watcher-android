@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new capability or usability improvement for The Watcher
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the real-life scenario or bypass you want to address.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How should it work from a user's perspective?
+    validations:
+      required: true
+
