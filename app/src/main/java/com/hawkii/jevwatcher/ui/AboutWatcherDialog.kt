@@ -20,7 +20,7 @@ import androidx.appcompat.app.AlertDialog
  */
 object AboutWatcherDialog {
 
-    const val SUPPORT_URL = "https://github.com/sponsors/HawkiiSpyder"
+    const val SUPPORT_URL = "https://ko-fi.com/hawkii41415"
 
     fun show(activity: Activity) {
         fun dp(v: Int) = WatcherTheme.dp(activity, v)
