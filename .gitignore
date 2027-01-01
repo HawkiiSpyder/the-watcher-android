@@ -27,8 +27,9 @@ keystore.properties
 *.jpeg
 *.png
 !app/src/main/res/drawable/ic_jev_launcher.png
+!docs/screenshots/*.png
 logs/
-screenshots/
+/screenshots/
 visual_snaps/
 ocr_dumps/
 test_artifacts/

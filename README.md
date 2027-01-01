@@ -11,6 +11,14 @@ It helps you block explicit content, lock distracting apps on custom schedules, 
 
 ---
 
+## Screenshots
+
+| Home & Live Shields | 8-Item Master Lock & Setup | Custom Blocklist & Gallery Shuffle | About The Watcher |
+| :---: | :---: | :---: | :---: |
+| ![Home Dashboard](docs/screenshots/home.png) | ![Setup & Master Lock](docs/screenshots/setup.png) | ![Blocklist & Gallery Shuffle](docs/screenshots/schedules.png) | ![About The Watcher](docs/screenshots/about.png) |
+
+---
+
 ## Why Use The Watcher?
 - **Three Independent Local Layers:**
   - **Layer 0 — Local DNS Sinkhole (`VpnService`):** Concurrent 12-thread DNS filter on Wi-Fi & 5G/LTE returning instant `NXDOMAIN` (`< 1 ms`) while normal IPv4/IPv6 traffic stays at native speed. Auto-restarts on reboot when enabled or locked.
