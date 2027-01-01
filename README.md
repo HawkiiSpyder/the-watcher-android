@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-F4E426.svg)](LICENSE)
 [![Platform: Android 8.0+](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-22C55E.svg)](#installing-on-any-android-phone-2-minutes-no-pc-needed)
 [![100% Local](https://img.shields.io/badge/Privacy-100%25%20On--Device%20%7C%20Zero%20Cloud-E85D04.svg)](PRIVACY.md)
+[![APK Downloads](https://img.shields.io/github/downloads/HawkiiSpyder/the-watcher-android/total?color=F4E426&label=APK%20Downloads)](https://github.com/HawkiiSpyder/the-watcher-android/releases/latest)
 
 **The Watcher** is a **100% local, privacy-first, free & open-source** Android digital guardian and TimeLock app.  
 It helps you block explicit content, lock distracting apps on custom schedules, and stick to your personal commitments—with **no accounts, no subscriptions, no ads, and zero cloud servers**.
